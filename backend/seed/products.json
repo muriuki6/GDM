@@ -1,0 +1,463 @@
+[
+ {
+  "id": "prod-001",
+  "name": "Vintage Denim Jacket",
+  "category": "Denim",
+  "price": 850,
+  "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 18,
+  "isEcoCertified": true,
+  "fabricType": "Cotton Denim",
+  "origin": "UK Bale #2847",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 104,
+   "length": 68,
+   "shoulders": 46
+  },
+  "defects": [],
+  "transparencyScore": 98
+ },
+ {
+  "id": "prod-002",
+  "name": "Classic Blue Jeans",
+  "category": "Denim",
+  "price": 650,
+  "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 24,
+  "isEcoCertified": true,
+  "fabricType": "Denim",
+  "origin": "USA Bale #4521",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "waist": 32,
+   "length": 106
+  },
+  "defects": [],
+  "transparencyScore": 95
+ },
+ {
+  "id": "prod-003",
+  "name": "Denim Skirt",
+  "category": "Denim",
+  "price": 450,
+  "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800&q=80",
+  "grade": "B",
+  "serviceLife": 12,
+  "isEcoCertified": false,
+  "fabricType": "Denim",
+  "origin": "Canada Bale #3421",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "waist": 28,
+   "length": 45
+  },
+  "defects": [
+   "Small stain on hem"
+  ],
+  "transparencyScore": 82
+ },
+ {
+  "id": "prod-004",
+  "name": "White Cotton Shirt",
+  "category": "Cotton Shirts",
+  "price": 350,
+  "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80",
+  "grade": "B",
+  "serviceLife": 8,
+  "isEcoCertified": false,
+  "fabricType": "100% Cotton",
+  "origin": "Kenya Bale #1823",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 98,
+   "length": 72,
+   "shoulders": 44
+  },
+  "defects": [
+   "Minor fading on collar"
+  ],
+  "transparencyScore": 85
+ },
+ {
+  "id": "prod-005",
+  "name": "Striped Cotton Shirt",
+  "category": "Cotton Shirts",
+  "price": 400,
+  "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 12,
+  "isEcoCertified": true,
+  "fabricType": "Cotton",
+  "origin": "Tanzania Bale #2947",
+  "importerId": "IMP-KE-6534",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 102,
+   "length": 75,
+   "shoulders": 46
+  },
+  "defects": [],
+  "transparencyScore": 92
+ },
+ {
+  "id": "prod-006",
+  "name": "Formal Cotton Shirt",
+  "category": "Cotton Shirts",
+  "price": 550,
+  "image": "https://images.unsplash.com/photo-1620799139834-6b8f844fbe61?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 18,
+  "isEcoCertified": true,
+  "fabricType": "Premium Cotton",
+  "origin": "UK Bale #8362",
+  "importerId": "IMP-KE-7821",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 100,
+   "length": 78,
+   "shoulders": 45
+  },
+  "defects": [],
+  "transparencyScore": 96
+ },
+ {
+  "id": "prod-007",
+  "name": "Basic Black T-Shirt",
+  "category": "T-Shirts",
+  "price": 200,
+  "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+  "grade": "B",
+  "serviceLife": 6,
+  "isEcoCertified": false,
+  "fabricType": "Cotton Blend",
+  "origin": "Uganda Bale #1293",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 96,
+   "length": 70
+  },
+  "defects": [
+   "Minor pilling"
+  ],
+  "transparencyScore": 80
+ },
+ {
+  "id": "prod-008",
+  "name": "Graphic Print T-Shirt",
+  "category": "T-Shirts",
+  "price": 250,
+  "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 8,
+  "isEcoCertified": false,
+  "fabricType": "100% Cotton",
+  "origin": "Kenya Bale #5672",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 98,
+   "length": 72
+  },
+  "defects": [],
+  "transparencyScore": 88
+ },
+ {
+  "id": "prod-009",
+  "name": "Polo T-Shirt",
+  "category": "T-Shirts",
+  "price": 320,
+  "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 12,
+  "isEcoCertified": true,
+  "fabricType": "Cotton Pique",
+  "origin": "South Africa Bale #4821",
+  "importerId": "IMP-KE-6534",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 100,
+   "length": 71
+  },
+  "defects": [],
+  "transparencyScore": 91
+ },
+ {
+  "id": "prod-010",
+  "name": "Floral Summer Dress",
+  "category": "Dresses",
+  "price": 580,
+  "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 15,
+  "isEcoCertified": true,
+  "fabricType": "Cotton Blend",
+  "origin": "Kenya Bale #7284",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 88,
+   "waist": 72,
+   "length": 95
+  },
+  "defects": [],
+  "transparencyScore": 94
+ },
+ {
+  "id": "prod-011",
+  "name": "Ankara Print Dress",
+  "category": "Dresses",
+  "price": 720,
+  "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 18,
+  "isEcoCertified": true,
+  "fabricType": "African Print Cotton",
+  "origin": "Ghana Bale #9473",
+  "importerId": "IMP-KE-7821",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 90,
+   "waist": 76,
+   "length": 105
+  },
+  "defects": [],
+  "transparencyScore": 97
+ },
+ {
+  "id": "prod-012",
+  "name": "Casual Midi Dress",
+  "category": "Dresses",
+  "price": 480,
+  "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=800&q=80",
+  "grade": "B",
+  "serviceLife": 10,
+  "isEcoCertified": false,
+  "fabricType": "Polyester Blend",
+  "origin": "Tanzania Bale #3821",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 92,
+   "waist": 78,
+   "length": 100
+  },
+  "defects": [
+   "Small thread pull"
+  ],
+  "transparencyScore": 83
+ },
+ {
+  "id": "prod-013",
+  "name": "Grey Hoodie",
+  "category": "Sweaters",
+  "price": 650,
+  "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 14,
+  "isEcoCertified": true,
+  "fabricType": "Cotton Fleece",
+  "origin": "USA Bale #5721",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 104,
+   "length": 68,
+   "shoulders": 46
+  },
+  "defects": [],
+  "transparencyScore": 92
+ },
+ {
+  "id": "prod-014",
+  "name": "Knit Sweater",
+  "category": "Sweaters",
+  "price": 550,
+  "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80",
+  "grade": "B",
+  "serviceLife": 12,
+  "isEcoCertified": false,
+  "fabricType": "Wool Blend",
+  "origin": "UK Bale #6284",
+  "importerId": "IMP-KE-6534",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 100,
+   "length": 65,
+   "shoulders": 44
+  },
+  "defects": [
+   "Minor loose thread"
+  ],
+  "transparencyScore": 86
+ },
+ {
+  "id": "prod-015",
+  "name": "Leather Jacket",
+  "category": "Jackets",
+  "price": 1200,
+  "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 36,
+  "isEcoCertified": true,
+  "fabricType": "Genuine Leather",
+  "origin": "Italy Bale #8473",
+  "importerId": "IMP-KE-7821",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 106,
+   "length": 70,
+   "shoulders": 48
+  },
+  "defects": [],
+  "transparencyScore": 96
+ },
+ {
+  "id": "prod-016",
+  "name": "Windbreaker",
+  "category": "Jackets",
+  "price": 680,
+  "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 18,
+  "isEcoCertified": false,
+  "fabricType": "Nylon",
+  "origin": "China Bale #4729",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "chest": 108,
+   "length": 72,
+   "shoulders": 50
+  },
+  "defects": [],
+  "transparencyScore": 89
+ },
+ {
+  "id": "prod-017",
+  "name": "Leather Handbag",
+  "category": "Accessories",
+  "price": 950,
+  "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 36,
+  "isEcoCertified": true,
+  "fabricType": "Genuine Leather",
+  "origin": "Italy Bale #3021",
+  "importerId": "IMP-KE-6534",
+  "kebsCertified": true,
+  "measurements": {
+   "length": 35,
+   "waist": 28
+  },
+  "defects": [],
+  "transparencyScore": 99
+ },
+ {
+  "id": "prod-018",
+  "name": "Canvas Backpack",
+  "category": "Accessories",
+  "price": 580,
+  "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80",
+  "grade": "B",
+  "serviceLife": 24,
+  "isEcoCertified": false,
+  "fabricType": "Canvas",
+  "origin": "Kenya Bale #9284",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "length": 45,
+   "waist": 30
+  },
+  "defects": [
+   "Small scuff mark"
+  ],
+  "transparencyScore": 84
+ },
+ {
+  "id": "prod-019",
+  "name": "Classic Sneakers",
+  "category": "Footwear",
+  "price": 450,
+  "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 18,
+  "isEcoCertified": false,
+  "fabricType": "Canvas & Rubber",
+  "origin": "Vietnam Bale #5382",
+  "importerId": "IMP-KE-7821",
+  "kebsCertified": true,
+  "measurements": {
+   "length": 28
+  },
+  "defects": [],
+  "transparencyScore": 88
+ },
+ {
+  "id": "prod-020",
+  "name": "Leather Boots",
+  "category": "Footwear",
+  "price": 880,
+  "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 30,
+  "isEcoCertified": true,
+  "fabricType": "Leather",
+  "origin": "UK Bale #7392",
+  "importerId": "IMP-KE-6534",
+  "kebsCertified": true,
+  "measurements": {
+   "length": 29
+  },
+  "defects": [],
+  "transparencyScore": 93
+ },
+ {
+  "id": "prod-021",
+  "name": "Khaki Chinos",
+  "category": "Trousers",
+  "price": 480,
+  "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 18,
+  "isEcoCertified": false,
+  "fabricType": "Cotton Twill",
+  "origin": "Kenya Bale #6421",
+  "importerId": "IMP-KE-5942",
+  "kebsCertified": true,
+  "measurements": {
+   "waist": 34,
+   "length": 108
+  },
+  "defects": [],
+  "transparencyScore": 90
+ },
+ {
+  "id": "prod-022",
+  "name": "Black Dress Pants",
+  "category": "Trousers",
+  "price": 520,
+  "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&q=80",
+  "grade": "A",
+  "serviceLife": 20,
+  "isEcoCertified": true,
+  "fabricType": "Polyester Blend",
+  "origin": "South Africa Bale #8291",
+  "importerId": "IMP-KE-7821",
+  "kebsCertified": true,
+  "measurements": {
+   "waist": 32,
+   "length": 106
+  },
+  "defects": [],
+  "transparencyScore": 94
+ }
+]

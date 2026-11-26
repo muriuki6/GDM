@@ -1,0 +1,16 @@
+{
+  "name": "gdm-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "description": "GDM (Gikomba Digital Marketplace) API: auth, catalog, M-Pesa escrow orders, circular-economy closet, vendor ledger, admin ops.",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "test": "node --test test/*.test.ts",
+    "migrate": "node scripts/migrate.ts",
+    "seed": "node scripts/seed.ts",
+    "create-admin": "node scripts/create-admin.ts"
+  }
+}

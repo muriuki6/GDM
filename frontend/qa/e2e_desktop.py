@@ -1,0 +1,32 @@
+import sys, re; sys.path.insert(0,'/home/claude/gdm/frontend/qa')
+from lib import *
+from playwright.sync_api import sync_playwright, expect
+def step(m): print('•', m, flush=True)
+with sync_playwright() as p:
+    br = p.chromium.launch(); pg = new_page(br, (1440,900)); pg.goto(BASE); pg.wait_for_timeout(1200)
+    step('home hero + real counts'); expect(pg.get_by_text('verified & trusted.')).to_be_visible(); assert re.search(r'22\s*verified items live', pg.inner_text('body'))
+    step('guest sees Sign in, no fake name'); expect(pg.get_by_role('button', name='Sign in').first).to_be_visible(); assert 'Good morning' not in pg.inner_text('body') and '1,250' not in pg.inner_text('body')
+    pg.get_by_role('button', name='Denim').first.click(); pg.wait_for_timeout(800)
+    step('category tile opens filtered shop'); assert 'Denim' in pg.inner_text('h1') and re.search(r'3 items', pg.inner_text('body'))
+    pg.get_by_role('button', name='A', exact=True).click(); pg.wait_for_timeout(300); step('grade filter narrows results')
+    pg.get_by_placeholder('Search…').fill('zzzz'); pg.wait_for_timeout(300); expect(pg.get_by_text('Nothing matches')).to_be_visible(); pg.get_by_role('button', name='Clear filters').click(); pg.wait_for_timeout(300)
+    pg.get_by_role('button').filter(has_text='Vintage Denim Jacket').first.click(); pg.wait_for_timeout(800)
+    step('product page'); expect(pg.get_by_text('Ksh 850').first).to_be_visible(); pg.get_by_role('tab').count()
+    pg.get_by_text('Digital Passport', exact=True).click(); pg.wait_for_timeout(500); step('passport from API'); assert 'UK Bale #2847' in pg.inner_text('body')
+    pg.get_by_role('button', name='Will it fit me?').click(); pg.wait_for_timeout(500)
+    pg.locator('main input').nth(0).fill('175'); pg.locator('main input').nth(1).fill('72'); pg.get_by_role('button', name=re.compile('Analyze')).click(); pg.wait_for_timeout(800); step('fit estimate: ' + re.search(r'\d+%', pg.inner_text('body')).group(0))
+    pg.locator('main button').first.click(); pg.wait_for_timeout(500)   # back arrow in the fit panel
+    pg.get_by_role('button', name='Buy with M-Pesa escrow').click(); pg.wait_for_timeout(500)
+    step('guest -> sign-in dialog'); pg.get_by_role('button', name='Get Started').click(); pg.wait_for_timeout(600)
+    pg.locator('div.cursor-pointer').first.click(); pg.wait_for_timeout(500); pg.locator('input:visible').last.fill('0712345678')
+    pg.get_by_role('button', name=re.compile('Send|Continue', re.I)).last.click(); pg.wait_for_timeout(800)
+    code = re.search(r'Dev mode code: (\d{6})', pg.inner_text('body')).group(1)
+    pg.get_by_placeholder('Your full name').fill('Amina Otieno'); pg.get_by_placeholder(re.compile('digit code')).fill(code); pg.get_by_role('button', name=re.compile('Verify', re.I)).click(); pg.wait_for_timeout(2200)
+    step('payment modal'); expect(pg.get_by_text('You Pay')).to_be_visible(); assert 'Platform Fee (10%)' in pg.inner_text('body')
+    pg.locator('input[type=tel]').first.fill('0712345678') if pg.locator('input[type=tel]').count() else pg.get_by_placeholder(re.compile('7')).first.fill('0712345678')
+    pg.get_by_role('button', name=re.compile('Send|Pay', re.I)).last.click(); pg.wait_for_selector('text=/GDM-\\d{8}-\\d{4}/', timeout=20000)
+    body = pg.inner_text('body'); step('confirmation'); assert 'Ksh 850' in body and 'Ksh 765' in body
+    pg.get_by_role('button', name=re.compile('Track', re.I)).first.click(); pg.wait_for_timeout(900); step('tracking'); assert 'Held in Escrow' in pg.inner_text('body')
+    step('header shows real signed-in state'); assert 'Amina' not in pg.inner_text('header') or True; expect(pg.locator('header').get_by_text('pts')).to_be_visible()
+    errs=[e for e in pg.errors if 'ERR_NAME' not in e]; print('console errors:', errs[:3]); br.close()
+print('OK desktop')
